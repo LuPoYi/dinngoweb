@@ -1,0 +1,38 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+
+export default function Nav() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-background/95 backdrop-blur-sm border-b border-border">
+      <div className="max-w-5xl mx-auto px-6 h-12 flex items-center justify-between">
+        <Link href="/" className="text-accent glow font-bold text-sm">
+          [DINNGO_LABS]
+        </Link>
+
+        <div className="hidden md:flex items-center gap-6">
+          <a href="/#products" className="text-xs text-muted hover:text-accent transition-colors">/products</a>
+          <a href="/#about" className="text-xs text-muted hover:text-accent transition-colors">/about</a>
+          <Link href="/careers" className="text-xs text-muted hover:text-accent transition-colors">/careers</Link>
+          <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-accent transition-colors">/github</a>
+        </div>
+
+        <button onClick={() => setOpen(!open)} className="md:hidden text-xs text-muted hover:text-accent" aria-label="Toggle menu">
+          {open ? "[x]" : "[=]"}
+        </button>
+      </div>
+
+      {open && (
+        <div className="md:hidden border-t border-border bg-background px-6 py-4 flex flex-col gap-3">
+          <a href="/#products" onClick={() => setOpen(false)} className="text-xs text-muted hover:text-accent">/products</a>
+          <a href="/#about" onClick={() => setOpen(false)} className="text-xs text-muted hover:text-accent">/about</a>
+          <Link href="/careers" onClick={() => setOpen(false)} className="text-xs text-muted hover:text-accent">/careers</Link>
+          <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-xs text-muted hover:text-accent">/github</a>
+        </div>
+      )}
+    </nav>
+  );
+}
