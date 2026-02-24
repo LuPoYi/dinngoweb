@@ -48,7 +48,7 @@ export default function CareersPage() {
         <div className="text-muted text-sm mb-3">$ dinngo --values</div>
 
         <div className="border border-border bg-card-bg card p-6 md:p-8 mb-12">
-          <div className="text-sm text-muted mb-4"># core values (readonly)</div>
+          <div className="text-base text-muted mb-4"># core values (readonly)</div>
           <div className="space-y-4">
             {values.map((value) => (
               <div key={value.key} className="flex gap-3">
@@ -65,7 +65,7 @@ export default function CareersPage() {
         <div className="text-muted text-sm mb-3">$ dinngo --perks</div>
 
         <div className="border border-accent/30 bg-card-bg card p-6 md:p-8 mb-12">
-          <pre className="text-sm leading-loose">
+          <pre className="text-base leading-loose">
 {`PERK                VALUE
 ────                ─────
 `}<span className="text-accent">remote_friendly</span>{`     work from anywhere
@@ -97,13 +97,13 @@ export default function CareersPage() {
               aria-label={`Apply for ${job.title} — ${job.team}`}
               className="block px-6 py-4 border-b border-border last:border-b-0 hover:bg-accent/5 transition-colors group"
             >
-              <div className="hidden md:grid grid-cols-[1fr_120px_140px_80px] gap-4 text-sm">
+              <div className="hidden md:grid grid-cols-[1fr_120px_140px_80px] gap-4 text-base">
                 <span className="text-foreground group-hover:text-accent transition-colors font-bold truncate">{job.title}</span>
                 <span className="text-muted truncate">{job.team}</span>
                 <span className="text-muted truncate">{job.location}</span>
                 <span className="text-accent font-bold">[{job.status}]</span>
               </div>
-              <div className="md:hidden text-sm">
+              <div className="md:hidden text-base">
                 <div className="text-foreground group-hover:text-accent transition-colors font-bold">{job.title}</div>
                 <div className="text-muted mt-1">{job.team} · {job.location} <span className="text-accent ml-2">[{job.status}]</span></div>
               </div>
@@ -111,13 +111,13 @@ export default function CareersPage() {
           ))}
         </div>
 
-        <div className="text-sm text-muted">
+        <div className="text-base text-muted">
           <span className="text-dim">#</span> Don&apos;t see a match? Email{" "}
           <a href="mailto:support@dinngo.co" className="text-accent hover:underline">support@dinngo.co</a>
         </div>
 
         <div className="mt-8">
-          <Link href="/" className="text-sm text-muted hover:text-accent transition-colors">$ cd ..</Link>
+          <Link href="/" className="text-base text-muted hover:text-accent transition-colors">$ cd ..</Link>
         </div>
       </div>
     </div>

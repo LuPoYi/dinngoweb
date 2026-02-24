@@ -92,7 +92,7 @@ export default function Products() {
               <p className="mt-4 text-muted text-base leading-relaxed">{product.description}</p>
 
               {product.stats.length > 0 && (
-                <div className="mt-5 font-mono text-sm space-y-1">
+                <div className="mt-5 font-mono text-base space-y-1">
                   {product.stats.map((stat) => (
                     <div key={stat.key}>
                       <span className="text-muted">{stat.key}:</span>{" "}
@@ -105,7 +105,7 @@ export default function Products() {
               {product.links.length > 0 && (
                 <div className="mt-5 flex flex-wrap gap-4">
                   {product.links.map((link) => (
-                    <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
+                    <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="text-base text-accent hover:underline">
                       → {link.label}
                     </a>
                   ))}

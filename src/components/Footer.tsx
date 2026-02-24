@@ -6,28 +6,28 @@ export default function Footer() {
       <div className="max-w-5xl mx-auto px-6 py-12">
         <div className="border border-border bg-card-bg card overflow-hidden font-mono">
           <div className="px-6 py-4 border-b border-border">
-            <div className="grid grid-cols-3 gap-6 text-xs text-dim">
+            <div className="hidden md:grid grid-cols-3 gap-6 text-xs text-dim">
               <span>PRODUCTS</span>
               <span>LINKS</span>
               <span>COMPANY</span>
             </div>
           </div>
 
-          <div className="grid grid-cols-3 gap-6 px-6 py-5">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-6 px-6 py-5">
             <div className="space-y-2.5">
-              <a href="https://furucombo.app" target="_blank" rel="noopener noreferrer" className="block text-sm text-muted hover:text-accent transition-colors">→ furucombo</a>
-              <a href="https://protocolink.com" target="_blank" rel="noopener noreferrer" className="block text-sm text-muted hover:text-accent transition-colors">→ protocolink</a>
-              <a href="https://www.portus.xyz" target="_blank" rel="noopener noreferrer" className="block text-sm text-muted hover:text-accent transition-colors">→ portus</a>
+              <a href="https://furucombo.app" target="_blank" rel="noopener noreferrer" className="block text-base text-muted hover:text-accent transition-colors">→ furucombo</a>
+              <a href="https://protocolink.com" target="_blank" rel="noopener noreferrer" className="block text-base text-muted hover:text-accent transition-colors">→ protocolink</a>
+              <a href="https://www.portus.xyz" target="_blank" rel="noopener noreferrer" className="block text-base text-muted hover:text-accent transition-colors">→ portus</a>
             </div>
 
             <div className="space-y-2.5">
-              <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="block text-sm text-muted hover:text-accent transition-colors">→ github</a>
+              <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="block text-base text-muted hover:text-accent transition-colors">→ github</a>
             </div>
 
             <div className="space-y-2.5">
-              <a href="/#about" className="block text-sm text-muted hover:text-accent transition-colors">→ about</a>
-              <Link href="/careers" className="block text-sm text-muted hover:text-accent transition-colors">→ careers</Link>
-              <a href="mailto:support@dinngo.co" className="block text-sm text-muted hover:text-accent transition-colors">→ contact</a>
+              <a href="/#about" className="block text-base text-muted hover:text-accent transition-colors">→ about</a>
+              <Link href="/careers" className="block text-base text-muted hover:text-accent transition-colors">→ careers</Link>
+              <a href="mailto:support@dinngo.co" className="block text-base text-muted hover:text-accent transition-colors">→ contact</a>
             </div>
           </div>
         </div>

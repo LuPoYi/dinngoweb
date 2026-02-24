@@ -24,17 +24,8 @@ billions in trade volume.
           </pre>
 
           <div className="mt-8 pt-6 border-t border-border">
-            <div className="text-sm text-muted mb-3">## Backed by</div>
-            <div className="flex flex-wrap gap-2">
-              {["Binance X", "Multicoin Capital", "1kx", "Defiance Capital", "SevenX Ventures"].map((name) => (
-                <span key={name} className="text-sm text-accent font-bold">[{name}]</span>
-              ))}
-            </div>
-          </div>
-
-          <div className="mt-6 pt-6 border-t border-border">
-            <div className="text-sm text-muted mb-3">## Locations</div>
-            <div className="text-sm">
+            <div className="text-base text-muted mb-3">## Locations</div>
+            <div className="text-base">
               <span className="text-foreground">Taipei, Taiwan</span>
               <span className="text-muted"> | </span>
               <span className="text-foreground">San Francisco, CA</span>
@@ -42,8 +33,8 @@ billions in trade volume.
           </div>
 
           <div className="mt-6 pt-6 border-t border-border">
-            <div className="text-sm text-muted mb-3">## Open Source</div>
-            <p className="text-sm text-muted">
+            <div className="text-base text-muted mb-3">## Open Source</div>
+            <p className="text-base text-muted">
               We build in the open. View our repos at{" "}
               <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-accent hover:underline">
                 github.com/dinngo

@@ -19,11 +19,12 @@ export default function Hero() {
 
         <div className="border border-border p-6 md:p-8 bg-card-bg card">
           <p className="text-foreground text-lg leading-relaxed">
-            &gt; Building the infrastructure layer for DeFi.
+            &gt; Rebuilding finance with better infrastructure.
           </p>
           <p className="text-muted leading-relaxed mt-3 text-base">
-            From composable strategies to intent-based execution, we ship
-            products that power the next generation of decentralized finance.
+            We build the rails that move money faster — from composable
+            strategies to intent-based execution, our products power the
+            next generation of financial infrastructure.
           </p>
         </div>
 
@@ -40,7 +41,7 @@ export default function Hero() {
           <div className="text-muted text-sm mb-3">$ dinngo --stats</div>
           <div className="border border-border bg-card-bg card overflow-hidden">
             <div className="px-6 py-4 border-b border-border text-xs text-dim">SYSTEM STATUS</div>
-            <div className="px-6 py-5 space-y-3 font-mono text-sm">
+            <div className="px-6 py-5 space-y-3 font-mono text-base">
               <div className="flex justify-between"><span className="text-muted">VOLUME_SETTLED</span><span className="text-accent glow font-bold">$11,000,000,000+</span></div>
               <div className="flex justify-between"><span className="text-muted">POSITIVE_SLIPPAGE</span><span className="text-accent glow font-bold">$70,000,000+</span></div>
               <div className="flex justify-between"><span className="text-muted">PROTOCOLS_INTEGRATED</span><span className="text-accent glow font-bold">87+</span></div>

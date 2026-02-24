@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
@@ -18,11 +19,15 @@ export default function Nav() {
           <a href="/#about" className="text-sm text-muted hover:text-accent transition-colors">/about</a>
           <Link href="/careers" className="text-sm text-muted hover:text-accent transition-colors">/careers</Link>
           <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-accent transition-colors">/github</a>
+          <ThemeToggle />
         </div>
 
-        <button onClick={() => setOpen(!open)} className="md:hidden text-sm text-muted hover:text-accent" aria-label="Toggle menu">
-          {open ? "[x]" : "[=]"}
-        </button>
+        <div className="flex items-center gap-3 md:hidden">
+          <ThemeToggle />
+          <button onClick={() => setOpen(!open)} className="text-sm text-muted hover:text-accent" aria-label="Toggle menu">
+            {open ? "[x]" : "[=]"}
+          </button>
+        </div>
       </div>
 
       {open && (

@@ -10,13 +10,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dinngo Labs — Building the Infrastructure Layer for DeFi",
+  title: "Dinngo Labs — Rebuilding Finance with Better Infrastructure",
   description:
-    "Dinngo Labs builds DeFi infrastructure products including Portus (intent solver), Furucombo (DeFi composability), and Protocolink (developer SDK). $11B+ volume settled.",
+    "Dinngo Labs builds financial infrastructure products including Portus (intent solver), Furucombo (DeFi composability), and Protocolink (developer SDK). $11B+ volume settled.",
   openGraph: {
-    title: "Dinngo Labs — Building the Infrastructure Layer for DeFi",
+    title: "Dinngo Labs — Rebuilding Finance with Better Infrastructure",
     description:
-      "From composable strategies to intent-based execution, we ship products that power the next generation of decentralized finance.",
+      "We build the rails that move money faster — from composable strategies to intent-based execution, powering the next generation of financial infrastructure.",
     url: "https://dinngo.co",
     siteName: "Dinngo Labs",
     type: "website",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Dinngo Labs",
     description:
-      "Building the infrastructure layer for DeFi. $11B+ volume settled.",
+      "Rebuilding finance with better infrastructure. $11B+ volume settled.",
   },
 };
 
@@ -35,7 +35,14 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `(function(){try{var t=localStorage.getItem("theme");if(t==="dark"||(t==null&&window.matchMedia("(prefers-color-scheme:dark)").matches)){document.documentElement.classList.add("dark")}}catch(e){}})()`,
+          }}
+        />
+      </head>
       <body className={`${geistMono.variable} font-mono antialiased`}>
         <Nav />
         <main>{children}</main>
