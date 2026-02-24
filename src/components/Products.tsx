@@ -65,34 +65,34 @@ export default function Products() {
   return (
     <section id="products" className="py-16 md:py-24">
       <div className="max-w-5xl mx-auto px-6">
-        <div className="text-muted text-xs mb-3">$ ls ./products/</div>
+        <div className="text-muted text-sm mb-3">$ ls ./products/</div>
 
         <div className="space-y-6">
           {products.map((product) => (
             <div
               key={product.id}
-              className={`border bg-card-bg p-6 md:p-8 transition-colors ${
+              className={`border bg-card-bg card p-6 md:p-8 transition-colors ${
                 product.legacy ? "border-dim" : "border-border hover:border-accent/40"
               }`}
             >
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <h3 className={`font-bold ${product.legacy ? "text-muted" : "text-accent glow"}`}>
+                  <h3 className={`text-lg font-bold ${product.legacy ? "text-muted" : "text-accent glow"}`}>
                     ./{product.id}/
                   </h3>
-                  <p className="text-foreground mt-1">{product.tagline}</p>
+                  <p className="text-foreground mt-1 text-base">{product.tagline}</p>
                 </div>
                 <div className="flex flex-wrap gap-2">
                   {product.badges.map((badge) => (
-                    <span key={badge} className="text-[11px] text-muted">[{badge}]</span>
+                    <span key={badge} className="text-xs text-muted">[{badge}]</span>
                   ))}
                 </div>
               </div>
 
-              <p className="mt-4 text-muted text-sm leading-relaxed">{product.description}</p>
+              <p className="mt-4 text-muted text-base leading-relaxed">{product.description}</p>
 
               {product.stats.length > 0 && (
-                <div className="mt-5 font-mono text-xs space-y-1">
+                <div className="mt-5 font-mono text-sm space-y-1">
                   {product.stats.map((stat) => (
                     <div key={stat.key}>
                       <span className="text-muted">{stat.key}:</span>{" "}
@@ -105,7 +105,7 @@ export default function Products() {
               {product.links.length > 0 && (
                 <div className="mt-5 flex flex-wrap gap-4">
                   {product.links.map((link) => (
-                    <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="text-xs text-accent hover:underline">
+                    <a key={link.label} href={link.href} target="_blank" rel="noopener noreferrer" className="text-sm text-accent hover:underline">
                       → {link.label}
                     </a>
                   ))}

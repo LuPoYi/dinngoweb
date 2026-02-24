@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #e0e0e0;
-  --accent: #FF8C21;
-  --accent-dim: #E07A1A;
-  --muted: #666666;
-  --border: #222222;
-  --card-bg: #111111;
-  --surface: #0f0f0f;
-  --dim: #333333;
+  --background: #F5F3EF;
+  --foreground: #111111;
+  --accent: #D4500A;
+  --accent-dim: #B8440A;
+  --muted: #555555;
+  --border: #C0BAB0;
+  --card-bg: #FFFEFB;
+  --surface: #EDEAE4;
+  --dim: #999490;
 }
 
 @theme inline {
@@ -30,8 +30,8 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-mono), "Courier New", Courier, monospace;
-  font-size: 14px;
-  line-height: 1.6;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
 html {
@@ -40,7 +40,7 @@ html {
 
 ::selection {
   background: var(--accent);
-  color: var(--background);
+  color: #ffffff;
 }
 
 body::after {
@@ -53,8 +53,8 @@ body::after {
     0deg,
     transparent,
     transparent 2px,
-    rgba(0, 0, 0, 0.03) 2px,
-    rgba(0, 0, 0, 0.03) 4px
+    rgba(0, 0, 0, 0.015) 2px,
+    rgba(0, 0, 0, 0.015) 4px
   );
 }
 
@@ -70,5 +70,9 @@ body::after {
 }
 
 .glow {
-  text-shadow: 0 0 8px rgba(255, 140, 33, 0.4);
+  text-shadow: 0 0 12px rgba(212, 80, 10, 0.4), 0 0 4px rgba(212, 80, 10, 0.2);
+}
+
+.card {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.04);
 }
