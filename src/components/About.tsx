@@ -9,8 +9,8 @@ export default function About() {
 {`# About Dinngo Labs
 
 Founded in 2015, Dinngo Labs is a product studio
-building DeFi infrastructure from Taipei and
-San Francisco.
+rebuilding financial infrastructure from Taipei
+and San Francisco.
 
 We've evolved from a mobile payment startup to a
 regulated DEX, to the team behind Furucombo — one
@@ -18,9 +18,9 @@ of DeFi's most recognized composability tools — and
 now Portus, a leading intent solver processing
 billions in trade volume.
 
-> Our mission: make DeFi accessible, secure, and
-> efficient for everyone — whether you're a
-> first-time user or a protocol developer.`}
+> Our mission: rebuild finance with better
+> infrastructure — making it faster, more open,
+> and more efficient for everyone.`}
           </pre>
 
           <div className="mt-8 pt-6 border-t border-border">
