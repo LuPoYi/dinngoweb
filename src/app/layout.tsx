@@ -10,13 +10,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Dinngo Labs — Rebuilding Finance with Better Infrastructure",
+  title: "Dinngo Labs — Better Technology, Simpler Finance",
   description:
-    "Dinngo Labs builds financial infrastructure products including Portus (intent solver), Furucombo (DeFi composability), and Protocolink (developer SDK). $11B+ volume settled.",
+    "Dinngo Labs builds DeFi infrastructure products including Portus (intent solver), Furucombo (DeFi aggregation), and Protocolink (developer SDK). $11B+ annual volume settled across 30+ countries.",
   openGraph: {
-    title: "Dinngo Labs — Rebuilding Finance with Better Infrastructure",
+    title: "Dinngo Labs — Better Technology, Simpler Finance",
     description:
-      "We build the rails that move money faster — from composable strategies to intent-based execution, powering the next generation of financial infrastructure.",
+      "From mobile payments to blockchain exchanges, from DeFi aggregation to intent solving — every transformation at Dinngo Labs revolves around one belief: better technology makes financial services simpler.",
     url: "https://dinngo.co",
     siteName: "Dinngo Labs",
     type: "website",
@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Dinngo Labs",
     description:
-      "Rebuilding finance with better infrastructure. $11B+ volume settled.",
+      "Better technology, simpler finance. $11B+ annual volume settled.",
   },
 };
 

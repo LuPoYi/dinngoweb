@@ -22,9 +22,10 @@ export default function Hero() {
             &gt; Rebuilding finance with better infrastructure.
           </p>
           <p className="text-muted leading-relaxed mt-3 text-base">
-            We build the rails that move money faster — from composable
-            strategies to intent-based execution, our products power the
-            next generation of financial infrastructure.
+            From mobile payments to blockchain exchanges, from DeFi
+            aggregation to intent solving — every transformation at Dinngo Labs
+            revolves around one belief: better technology makes financial
+            services simpler.
           </p>
         </div>
 
@@ -42,10 +43,10 @@ export default function Hero() {
           <div className="border border-border bg-card-bg card overflow-hidden">
             <div className="px-6 py-4 border-b border-border text-xs text-dim">SYSTEM STATUS</div>
             <div className="px-6 py-5 space-y-3 font-mono text-base">
-              <div className="flex justify-between"><span className="text-muted">VOLUME_SETTLED</span><span className="text-accent glow font-bold">$11,000,000,000+</span></div>
+              <div className="flex justify-between"><span className="text-muted">ANNUAL_VOLUME</span><span className="text-accent glow font-bold">$11,000,000,000+</span></div>
               <div className="flex justify-between"><span className="text-muted">POSITIVE_SLIPPAGE</span><span className="text-accent glow font-bold">$70,000,000+</span></div>
-              <div className="flex justify-between"><span className="text-muted">PROTOCOLS_INTEGRATED</span><span className="text-accent glow font-bold">87+</span></div>
-              <div className="flex justify-between"><span className="text-muted">FOUNDED</span><span className="text-accent glow font-bold">2015</span></div>
+              <div className="flex justify-between"><span className="text-muted">COUNTRIES_SERVED</span><span className="text-accent glow font-bold">30+</span></div>
+              <div className="flex justify-between"><span className="text-muted">SINCE</span><span className="text-accent glow font-bold">2014</span></div>
             </div>
           </div>
         </div>

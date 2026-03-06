@@ -2,26 +2,25 @@ const products = [
   {
     id: "portus",
     name: "PORTUS",
-    tagline: "The leading intent solver for DeFi.",
+    tagline: "Intent-based trade solver.",
     description:
-      "When traders swap on CoW Swap or Uniswap, Portus competes to win their orders — solving CoW Protocol batch auctions and filling UniswapX intents to deliver optimal execution. We route across 87+ protocols to find the best price, returning $70M+ in positive slippage to traders over the past two years.",
+      "Active on major intent protocols like CoW Protocol and UniswapX, Portus finds the optimal execution path and price for users on-chain. Processing over $11 billion in annual trade volume, serving users from 30+ countries with Europe and the US as primary markets. Continuously optimizing algorithms and liquidity integration to deliver better trading outcomes.",
     stats: [
-      { key: "volume_settled", val: "$11B+" },
+      { key: "annual_volume", val: "$11B+" },
       { key: "positive_slippage", val: "$70M+" },
-      { key: "trades_executed", val: "2.8M+" },
+      { key: "countries", val: "30+" },
     ],
-    badges: ["cowswap", "uniswap"],
+    badges: ["cow-protocol", "uniswapx"],
     links: [
       { label: "portus.xyz", href: "https://www.portus.xyz" },
-      { label: "dashboard", href: "https://www.portus.xyz" },
     ],
   },
   {
     id: "furucombo",
     name: "FURUCOMBO",
-    tagline: "Compose DeFi strategies visually.",
+    tagline: "DeFi aggregation platform.",
     description:
-      "Drag-and-drop multi-protocol transactions into a single execution. Manage lending positions, swap across DEXes, and automate complex DeFi workflows — no code required.",
+      "A drag-and-drop DeFi aggregation platform that lets users combine multiple protocol operations into a single transaction — no code required. Cross-protocol asset transfers, flash loan arbitrage, or multi-step DeFi strategies, all through visual composition. Pioneered the \"DeFi Lego\" concept, with annual transaction volume exceeding NT$120 billion by 2021.",
     stats: [
       { key: "protocols", val: "80+" },
       { key: "chains", val: "10+" },
@@ -35,29 +34,19 @@ const products = [
   {
     id: "protocolink",
     name: "PROTOCOLINK",
-    tagline: "The composability engine behind our products.",
+    tagline: "DeFi developer SDK & API.",
     description:
-      "A developer SDK for building multi-protocol DeFi transactions. TypeScript and Go SDKs with Permit2 integration and 87+ protocol integrations across 10+ chains.",
+      "Developer-facing infrastructure offering highly composable APIs and SDKs. Integrate multiple DeFi protocol functionalities without writing smart contracts. From lending position management (Lending Kit) and multi-step transaction bundling (Zaps) to automation and flash loan bots. Supports Ethereum, Arbitrum, Base, Polygon, Optimism and more.",
     stats: [
       { key: "integrations", val: "87+" },
       { key: "chains", val: "10+" },
     ],
     badges: ["typescript", "go", "open-source"],
     links: [
+      { label: "protocolink.com", href: "https://protocolink.com" },
       { label: "docs", href: "https://docs.protocolink.com" },
       { label: "github", href: "https://github.com/dinngo" },
     ],
-  },
-  {
-    id: "dinngo-exchange",
-    name: "DINNGO_EXCHANGE",
-    tagline: "Where it all started.",
-    description:
-      "In 2019, we built the first decentralized exchange registered as an MSB with FinCEN — pioneering regulatory-compliant DEX trading.",
-    stats: [],
-    badges: ["fincen-msb", "2019"],
-    links: [],
-    legacy: true,
   },
 ];
 
@@ -71,13 +60,11 @@ export default function Products() {
           {products.map((product) => (
             <div
               key={product.id}
-              className={`border bg-card-bg card p-6 md:p-8 transition-colors ${
-                product.legacy ? "border-dim" : "border-border hover:border-accent/40"
-              }`}
+              className="border bg-card-bg card p-6 md:p-8 transition-colors border-border hover:border-accent/40"
             >
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
-                  <h3 className={`text-lg font-bold ${product.legacy ? "text-muted" : "text-accent glow"}`}>
+                  <h3 className="text-lg font-bold text-accent glow">
                     ./{product.id}/
                   </h3>
                   <p className="text-foreground mt-1 text-base">{product.tagline}</p>

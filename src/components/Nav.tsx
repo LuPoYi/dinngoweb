@@ -17,6 +17,7 @@ export default function Nav() {
         <div className="hidden md:flex items-center gap-8">
           <a href="/#products" className="text-sm text-muted hover:text-accent transition-colors">/products</a>
           <a href="/#about" className="text-sm text-muted hover:text-accent transition-colors">/about</a>
+          <a href="/#mission" className="text-sm text-muted hover:text-accent transition-colors">/mission</a>
           <Link href="/careers" className="text-sm text-muted hover:text-accent transition-colors">/careers</Link>
           <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-accent transition-colors">/github</a>
           <ThemeToggle />
@@ -34,6 +35,7 @@ export default function Nav() {
         <div className="md:hidden border-t border-border bg-background px-6 py-4 flex flex-col gap-4">
           <a href="/#products" onClick={() => setOpen(false)} className="text-sm text-muted hover:text-accent">/products</a>
           <a href="/#about" onClick={() => setOpen(false)} className="text-sm text-muted hover:text-accent">/about</a>
+          <a href="/#mission" onClick={() => setOpen(false)} className="text-sm text-muted hover:text-accent">/mission</a>
           <Link href="/careers" onClick={() => setOpen(false)} className="text-sm text-muted hover:text-accent">/careers</Link>
           <a href="https://github.com/dinngo" target="_blank" rel="noopener noreferrer" className="text-sm text-muted hover:text-accent">/github</a>
         </div>

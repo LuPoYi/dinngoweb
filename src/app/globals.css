@@ -1,27 +1,29 @@
 @import "tailwindcss";
 
-:root {
-  --background: #F5F3EF;
-  --foreground: #111111;
-  --accent: #D4500A;
-  --accent-dim: #B8440A;
-  --muted: #555555;
-  --border: #C0BAB0;
-  --card-bg: #FFFEFB;
-  --surface: #EDEAE4;
-  --dim: #999490;
-}
+@layer base {
+  :root {
+    --background: #F5F3EF;
+    --foreground: #111111;
+    --accent: #D4500A;
+    --accent-dim: #B8440A;
+    --muted: #555555;
+    --border: #C0BAB0;
+    --card-bg: #FFFEFB;
+    --surface: #EDEAE4;
+    --dim: #999490;
+  }
 
-html.dark {
-  --background: #0a0a0a;
-  --foreground: #f0f0f0;
-  --accent: #FF8C21;
-  --accent-dim: #E07A1A;
-  --muted: #909090;
-  --border: #2a2a2a;
-  --card-bg: #111111;
-  --surface: #0f0f0f;
-  --dim: #555555;
+  html.dark {
+    --background: #0a0a0a;
+    --foreground: #f0f0f0;
+    --accent: #FF8C21;
+    --accent-dim: #E07A1A;
+    --muted: #909090;
+    --border: #2a2a2a;
+    --card-bg: #111111;
+    --surface: #0f0f0f;
+    --dim: #555555;
+  }
 }
 
 @theme inline {
@@ -70,14 +72,16 @@ body::after {
   );
 }
 
-html.dark body::after {
-  background: repeating-linear-gradient(
-    0deg,
-    transparent,
-    transparent 2px,
-    rgba(0, 0, 0, 0.03) 2px,
-    rgba(0, 0, 0, 0.03) 4px
-  );
+@layer base {
+  html.dark body::after {
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0, 0, 0, 0.03) 2px,
+      rgba(0, 0, 0, 0.03) 4px
+    );
+  }
 }
 
 @keyframes blink {
@@ -86,7 +90,7 @@ html.dark body::after {
 }
 
 .cursor-blink::after {
-  content: "█";
+  content: "\2588";
   animation: blink 1s step-end infinite;
   color: var(--accent);
 }
@@ -95,14 +99,16 @@ html.dark body::after {
   text-shadow: 0 0 12px rgba(212, 80, 10, 0.4), 0 0 4px rgba(212, 80, 10, 0.2);
 }
 
-html.dark .glow {
-  text-shadow: 0 0 8px rgba(255, 140, 33, 0.4);
+@layer base {
+  html.dark .glow {
+    text-shadow: 0 0 8px rgba(255, 140, 33, 0.4);
+  }
+
+  html.dark .card {
+    box-shadow: none;
+  }
 }
 
 .card {
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.04);
-}
-
-html.dark .card {
-  box-shadow: none;
 }

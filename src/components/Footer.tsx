@@ -26,6 +26,7 @@ export default function Footer() {
 
             <div className="space-y-2.5">
               <a href="/#about" className="block text-base text-muted hover:text-accent transition-colors">→ about</a>
+              <a href="/#mission" className="block text-base text-muted hover:text-accent transition-colors">→ mission</a>
               <Link href="/careers" className="block text-base text-muted hover:text-accent transition-colors">→ careers</Link>
               <a href="mailto:support@dinngo.co" className="block text-base text-muted hover:text-accent transition-colors">→ contact</a>
             </div>

@@ -4,21 +4,21 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Careers — Dinngo Labs",
   description:
-    "Join Dinngo Labs and build the future of DeFi. Open positions across engineering, research, and product.",
+    "Join Dinngo Labs and build the future of DeFi infrastructure. Open positions across engineering and research.",
 };
 
 const values = [
-  { key: "ship_over_talk", description: "We bias toward action. Ideas are cheap, execution is everything." },
-  { key: "deep_ownership", description: "You own your domain end to end, from architecture to deployment." },
-  { key: "defi_native", description: "We use what we build. Everyone on the team is a DeFi user first." },
-  { key: "open_source", description: "Our code is public. We build in the open and contribute to the ecosystem." },
+  { key: "engineering_driven", description: "We're an engineering-led team. Everyone is expected to understand the full product picture, participate in strategy discussions, and stay sharp on market dynamics." },
+  { key: "open_transparent", description: "We value open and transparent communication. Good decisions come from thorough information sharing and candid dialogue." },
+  { key: "deep_ownership", description: "Every team member is more than just an executor. You own your domain end to end, from architecture to deployment." },
+  { key: "defi_native", description: "We use what we build. Deep technical expertise in smart contracts, MEV research, and intent-based systems." },
 ];
 
 const openings = [
   { title: "Senior Solidity Engineer", team: "portus", location: "taipei/remote", type: "full-time", status: "OPEN" },
   { title: "Backend Engineer (Go)", team: "portus", location: "taipei/remote", type: "full-time", status: "OPEN" },
   { title: "Senior Frontend Engineer", team: "furucombo", location: "taipei/remote", type: "full-time", status: "OPEN" },
-  { title: "DeFi Research Analyst", team: "dinngo-labs", location: "taipei/remote", type: "full-time", status: "OPEN" },
+  { title: "DeFi Research Analyst", team: "dinngo", location: "taipei/remote", type: "full-time", status: "OPEN" },
 ];
 
 export default function CareersPage() {
@@ -39,9 +39,10 @@ export default function CareersPage() {
         <div className="border border-border bg-card-bg card p-6 md:p-8 mb-12">
           <p className="text-foreground text-lg leading-relaxed">&gt; Build the future of DeFi with us.</p>
           <p className="text-muted leading-relaxed mt-3 text-base">
-            We&apos;re a team of engineers, researchers, and builders obsessed
-            with DeFi infrastructure. We work across Taipei and San Francisco,
-            shipping products used by millions.
+            We&apos;re an engineering-driven team building DeFi
+            infrastructure from Taipei. Our technical depth spans smart
+            contract development, MEV research, on-chain trade routing,
+            and intent-based architecture design.
           </p>
         </div>
 
