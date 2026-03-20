@@ -48,7 +48,7 @@ body {
   line-height: 1.7;
 }
 
-html {
+html[data-scroll-behavior="smooth"] {
   scroll-behavior: smooth;
 }
 

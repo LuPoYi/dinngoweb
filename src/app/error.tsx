@@ -13,9 +13,9 @@ export default function Error({
         <p className="text-muted mb-8">An unexpected error occurred.</p>
         <button
           onClick={reset}
-          className="px-6 py-3 rounded-full bg-accent text-white text-sm font-semibold hover:bg-accent-hover transition-colors"
+          className="px-6 py-2.5 bg-accent text-white text-sm font-bold hover:bg-accent-dim transition-colors"
         >
-          Try again
+          [ TRY AGAIN ]
         </button>
       </div>
     </div>
