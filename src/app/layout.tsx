@@ -10,6 +10,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://dinngo.co"),
   title: "Dinngo Labs — Better Technology, Simpler Finance",
   description:
     "Dinngo Labs builds DeFi infrastructure products including Portus (intent solver), Furucombo (DeFi aggregation), and Protocolink (developer SDK). $11B+ annual volume settled across 30+ countries.",
@@ -20,12 +21,21 @@ export const metadata: Metadata = {
     url: "https://dinngo.co",
     siteName: "Dinngo Labs",
     type: "website",
+    images: [
+      {
+        url: "/og-image.jpg",
+        width: 4000,
+        height: 2500,
+        alt: "Dinngo Labs",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Dinngo Labs",
     description:
       "Better technology, simpler finance. $11B+ annual volume settled.",
+    images: ["/og-image.jpg"],
   },
   icons: {
     icon: [
