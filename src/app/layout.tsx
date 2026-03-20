@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Dinngo Labs — Better Technology, Simpler Finance",
     description:
-      "From mobile payments to blockchain exchanges, from DeFi aggregation to intent solving — every transformation at Dinngo Labs revolves around one belief: better technology makes financial services simpler.",
+      "We build the rails that move money faster — from composable strategies to intent-based execution, our products power the next generation of financial infrastructure.",
     url: "https://dinngo.co",
     siteName: "Dinngo Labs",
     type: "website",

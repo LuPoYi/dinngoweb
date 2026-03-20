@@ -22,10 +22,9 @@ export default function Hero() {
             &gt; Rebuilding finance with better infrastructure.
           </p>
           <p className="text-muted leading-relaxed mt-3 text-base">
-            From mobile payments to blockchain exchanges, from DeFi
-            aggregation to intent solving — every transformation at Dinngo Labs
-            revolves around one belief: better technology makes financial
-            services simpler.
+            We build the rails that move money faster — from composable
+            strategies to intent-based execution, our products power the next
+            generation of financial infrastructure.
           </p>
         </div>
 
