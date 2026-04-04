@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section className="pt-24 pb-16 md:pt-32 md:pb-24">
       <div className="max-w-5xl mx-auto px-6">
-        <pre className="text-accent glow font-bold text-xs md:text-sm leading-tight mb-10 overflow-x-auto">
+        <pre className="text-accent glow font-bold text-[10px] md:text-sm leading-tight mb-10 overflow-x-auto">
 {`
  ____  _                           _          _
 |  _ \\(_)_ __  _ __   __ _  ___   | |    __ _| |__  ___
